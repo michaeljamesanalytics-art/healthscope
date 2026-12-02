@@ -328,6 +328,84 @@
     "review_note": "The reported 117 and 181 are outputs of a documented local intervention, not proof of statewide coverage or reduced mortality. Keep the local project separate from the later 2026 state-level campaign."
   },
   {
+    "id": "2681185211879c081ceb",
+    "title": "Head-mounted virtual reality for hospitalised patient education: A scoping review.",
+    "source_title": "Head-mounted virtual reality for hospitalised patient education: A scoping review.",
+    "source": "PubMed · Int J Nurs Stud Adv",
+    "published": "2026-11-20",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43116125/",
+    "evidence_type": "Research citation",
+    "evidence_status": "Source-anchored synthesis, not independent outcome verification",
+    "mode": "AI-assisted primary-source analysis (gemini) · requires human review",
+    "generated_at": "2026-12-02",
+    "what_happened": "Researchers conducted a scoping review of 26 studies to map the use of head-mounted virtual reality (VR) for patient education in hospital settings.",
+    "before": "Not established in the source reviewed. To establish a baseline, one would need to research historical patient education methods (e.g., paper pamphlets, verbal instruction) and their associated rates of patient engagement and cognitive load in the same clinical populations.",
+    "what_changed": "The review synthesized existing literature to categorize VR applications, patient characteristics, and outcomes, identifying that most research consists of small-scale pilot studies or randomized controlled trials.",
+    "evidence": "The review identified 26 studies involving 1,704 participants, with over 70% of studies reporting significant improvements in outcomes like anxiety and knowledge levels post-intervention.",
+    "limitations": "The evidence is limited by high heterogeneity in intervention parameters and outcome measurement instruments, which prevents direct comparison across studies.",
+    "vocabulary": [
+      {
+        "term": "Scoping Review",
+        "meaning": "A research method used to map the available evidence on a topic, identifying key concepts and gaps rather than just answering a single clinical question."
+      },
+      {
+        "term": "Heterogeneity",
+        "meaning": "In data analysis, this refers to the lack of uniformity in data, making it difficult to combine or compare results from different studies."
+      },
+      {
+        "term": "PRISMA",
+        "meaning": "Preferred Reporting Items for Systematic Reviews and Meta-Analyses; a set of evidence-based minimum items for reporting in systematic reviews."
+      },
+      {
+        "term": "Taxonomy",
+        "meaning": "A scheme of classification used to organize information into categories or groups."
+      }
+    ],
+    "metrics": [
+      "Average time spent in VR environment per patient",
+      "Pre- vs. post-intervention knowledge assessment scores",
+      "Patient-reported satisfaction score (Likert scale)"
+    ],
+    "bi_lessons": "When dealing with heterogeneous data sources, analysts must prioritize data standardization and normalization before attempting to aggregate performance metrics across different clinical departments.",
+    "question": "How can we standardize the measurement of 'patient engagement' across diverse clinical departments using VR education tools?",
+    "research_depth": "Primary source analyzed with matched quotations",
+    "source_documents": [
+      {
+        "title": "Head-mounted virtual reality for hospitalised patient education: A scoping review.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43116125/",
+        "type": "Journal Article, Review",
+        "method": "PubMed abstract via NCBI EFetch",
+        "retrieved_at": "2026-12-02T01:43:31+00:00",
+        "source_level": "Primary source excerpt",
+        "reason": ""
+      }
+    ],
+    "support_quotes": [
+      {
+        "section": "evidence",
+        "quote": "Anxiety, simulation satisfaction, understanding, and knowledge level were the primarily assessed outcomes, with >70% of studies",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43116125/"
+      }
+    ],
+    "analyst_exercise": {
+      "business_question": "Does VR-based education correlate with higher patient satisfaction scores compared to traditional methods?",
+      "dataset_design": "Create a table with columns: Patient_ID, Department, Education_Method (VR vs Traditional), Pre_Score, Post_Score, Satisfaction_Score.",
+      "data_quality_check": "Verify that all Satisfaction_Score entries fall within the defined 1-5 range and check for null values in the Education_Method column.",
+      "power_bi_deliverable": "A scatter plot showing the relationship between 'Time in VR' and 'Post-Score' improvement, filtered by clinical department.",
+      "sql_practice": "Write a query to calculate the average improvement (Post_Score - Pre_Score) grouped by Department for all patients who used VR."
+    },
+    "reading_tasks": [
+      "Open the primary source. Identify its authors or issuing organization, date and intended audience.",
+      "Find the baseline workflow and the actual intervention; do not assume either is described.",
+      "Separate measured outcomes from projected benefits, then identify possible confounders."
+    ],
+    "review_note": "Original-source text was retrieved and at least one exact evidence quotation was matched automatically. This does not guarantee the accuracy of all AI interpretations. Review the full source before citing.",
+    "ai_last_attempt_at": "2026-12-02T01:43:31+00:00",
+    "ai_last_attempt_provider": "gemini",
+    "ai_last_attempt_model": "gemini-3.1-flash-lite",
+    "ai_provider": "gemini"
+  },
+  {
     "id": "93ac377b0529aa3ba117",
     "title": "The City as a Learning Health System for Public Health Action.",
     "source_title": "The City as a Learning Health System for Public Health Action.",
