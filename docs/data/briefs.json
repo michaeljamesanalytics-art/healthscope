@@ -328,6 +328,84 @@
     "review_note": "The reported 117 and 181 are outputs of a documented local intervention, not proof of statewide coverage or reduced mortality. Keep the local project separate from the later 2026 state-level campaign."
   },
   {
+    "id": "c6d30b1b29e232763d2c",
+    "title": "The Right Service, for the Right Person, at the Right Time: Implementation and Evaluation of TEMPORL, a Stepped-care Digital Health Intervention to Support Patients and Their Caregivers After Radiotherapy for Head and Ne",
+    "source_title": "The Right Service, for the Right Person, at the Right Time: Implementation and Evaluation of TEMPORL, a Stepped-care Digital Health Intervention to Support Patients and Their Caregivers After Radiotherapy for Head and Ne",
+    "source": "ClinicalTrials.gov",
+    "published": "2026-12-15",
+    "source_url": "https://clinicaltrials.gov/study/NCT07994597",
+    "evidence_type": "Clinical trial registry",
+    "evidence_status": "Source-anchored synthesis, not independent outcome verification",
+    "mode": "AI-assisted primary-source analysis (gemini) · requires human review",
+    "generated_at": "2026-12-16",
+    "what_happened": "Researchers are conducting a prospective, single-arm, convergent mixed-methods feasibility study of TEMPORL, a web-based, stepped-care self-management program for head and neck cancer (HNC) survivors and their caregivers.",
+    "before": "Not established in the source reviewed. To establish a baseline, one would need to research current standard-of-care follow-up protocols, average time to discharge from rehabilitation services, and existing rates of patient adherence to post-radiotherapy recovery plans at the participating clinical site.",
+    "what_changed": "The study introduces TEMPORL, which uses a stepped-care model to tailor support levels, utilizing web-based modules, lay guides, and healthcare professional intervention to assist survivors in managing physical and psychosocial challenges.",
+    "evidence": "The study is currently in the recruitment phase (NCT07994597) with a target enrollment of 30 participants to evaluate acceptability, feasibility, and fidelity over a six-month period.",
+    "limitations": "The study is a single-arm feasibility trial with a small sample size (n=30), which limits the ability to generalize findings or determine clinical effectiveness compared to a control group.",
+    "vocabulary": [
+      {
+        "term": "Stepped-care",
+        "meaning": "A system of delivering healthcare where the intensity of support is tailored to the patient's specific needs, often starting with low-intensity self-management and escalating to professional care if required."
+      },
+      {
+        "term": "Fidelity",
+        "meaning": "The degree to which an intervention is implemented as intended by the program developers."
+      },
+      {
+        "term": "Dyad",
+        "meaning": "In this context, the pairing of a cancer survivor and their family caregiver, treated as a single unit for support purposes."
+      },
+      {
+        "term": "Convergent mixed-methods",
+        "meaning": "A research design where quantitative and qualitative data are collected and analyzed separately, then merged to compare or validate findings."
+      }
+    ],
+    "metrics": [
+      "Percentage of participants who successfully transition between stepped-care levels.",
+      "Average time elapsed between radiotherapy discharge and first login to the TEMPORL platform.",
+      "Ratio of lay-guide support interactions to healthcare professional escalations."
+    ],
+    "bi_lessons": "When tracking digital health interventions, it is critical to capture both automated system logs (e.g., module completion, time-on-task) and manual implementation logs (e.g., referral rates, technical issues) to provide a holistic view of user engagement and program fidelity.",
+    "question": "How can we effectively integrate automated web analytics with manual recruitment logs to measure the 'stepped-care' transition points in a patient's recovery journey?",
+    "research_depth": "Primary source analyzed with matched quotations",
+    "source_documents": [
+      {
+        "title": "The Right Service, for the Right Person, at the Right Time: Implementation and Evaluation of TEMPORL, a Stepped-care Digital Health Intervention to Support Patients and Their Caregivers After Radiotherapy for Head and Ne",
+        "url": "https://clinicaltrials.gov/study/NCT07994597",
+        "type": "INTERVENTIONAL",
+        "method": "ClinicalTrials.gov protocol and results sections",
+        "retrieved_at": "2026-12-16T02:03:41+00:00",
+        "source_level": "Primary source excerpt",
+        "reason": ""
+      }
+    ],
+    "support_quotes": [
+      {
+        "section": "what_changed",
+        "quote": "TEMPORL is a tailored, asynchronous, stepped-care web-based self-management program that combines behaviour change strategies, personalized support",
+        "source_url": "https://clinicaltrials.gov/study/NCT07994597"
+      }
+    ],
+    "analyst_exercise": {
+      "business_question": "Which modules in the TEMPORL platform have the highest drop-off rates among participants?",
+      "dataset_design": "A relational schema containing a 'Participants' table (ID, demographics), a 'Module_Logs' table (ParticipantID, ModuleID, StartTime, EndTime, CompletionStatus), and a 'Support_Events' table (ParticipantID, EventType, EscalationLevel).",
+      "data_quality_check": "Validate that 'EndTime' is always greater than 'StartTime' and that all 'ParticipantID' entries in the logs exist in the master participant registry.",
+      "power_bi_deliverable": "A funnel chart visualizing the progression of participants through the stepped-care modules and a line chart showing daily active usage trends.",
+      "sql_practice": "Write a query to calculate the average time spent per module, grouped by the participant's assigned 'stepped-care' tier."
+    },
+    "reading_tasks": [
+      "Open the primary source. Identify its authors or issuing organization, date and intended audience.",
+      "Find the baseline workflow and the actual intervention; do not assume either is described.",
+      "Separate measured outcomes from projected benefits, then identify possible confounders."
+    ],
+    "review_note": "Original-source text was retrieved and at least one exact evidence quotation was matched automatically. This does not guarantee the accuracy of all AI interpretations. Review the full source before citing.",
+    "ai_last_attempt_at": "2026-12-16T02:03:41+00:00",
+    "ai_last_attempt_provider": "gemini",
+    "ai_last_attempt_model": "gemini-3.1-flash-lite",
+    "ai_provider": "gemini"
+  },
+  {
     "id": "2681185211879c081ceb",
     "title": "Head-mounted virtual reality for hospitalised patient education: A scoping review.",
     "source_title": "Head-mounted virtual reality for hospitalised patient education: A scoping review.",
