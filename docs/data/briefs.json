@@ -406,6 +406,80 @@
     "ai_provider": "gemini"
   },
   {
+    "id": "bd85a3d3682907d1dbed",
+    "title": "Bridging the implementation gap in global brain health: lessons from Canadian initiatives.",
+    "source_title": "Bridging the implementation gap in global brain health: lessons from Canadian initiatives.",
+    "source": "PubMed · Lancet Reg Health Am",
+    "published": "2026-12-09",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217372/",
+    "evidence_type": "Research citation",
+    "evidence_status": "Source-anchored synthesis, not independent outcome verification",
+    "mode": "AI-assisted primary-source analysis (gemini) · requires human review",
+    "generated_at": "2026-12-20",
+    "what_happened": "The authors reviewed Canadian brain health initiatives and proposed the 'CanDo Brain Health Implementation Initiative,' a community-based, three-tier stepped-care framework.",
+    "before": "Not established in the source reviewed. To establish a baseline, one would need to research historical data on the volume of patients referred to specialists versus those managed in primary care settings for brain health conditions prior to the implementation of the CanDo framework.",
+    "what_changed": "The proposed framework shifts from traditional specialist-dependent models to a community-based approach using automated digital prompts and task-shifted brain health coaching.",
+    "evidence": "The source describes the CanDo framework as a proposed model; no quantitative results or clinical trial outcomes are reported.",
+    "limitations": "The source provides a conceptual framework rather than empirical evidence of effectiveness. It does not report patient outcomes, cost-effectiveness data, or comparative metrics against existing standards of care.",
+    "vocabulary": [
+      {
+        "term": "Stepped-care",
+        "meaning": "A system of delivering healthcare where the least intensive intervention is provided first, escalating only if the patient does not improve."
+      },
+      {
+        "term": "Task-shifted",
+        "meaning": "The process of delegating tasks to less specialized health workers to increase efficiency and access to care."
+      },
+      {
+        "term": "Primary prevention",
+        "meaning": "Interventions aimed at preventing the onset of a disease or condition before it occurs."
+      }
+    ],
+    "metrics": [
+      "Percentage of patients successfully managed at the community level without primary care referral",
+      "Average time elapsed between digital prompt delivery and patient risk threshold crossing",
+      "Ratio of task-shifted coaching sessions to specialist consultations"
+    ],
+    "bi_lessons": "When designing healthcare dashboards, distinguish between 'process measures' (e.g., number of digital prompts sent) and 'outcome measures' (e.g., changes in patient risk scores). Ensure data granularity allows for tracking patients across the three tiers of the stepped-care model.",
+    "question": "How can BI tools effectively track patient progression through a stepped-care model to ensure timely referral to primary care?",
+    "research_depth": "Primary source analyzed with matched quotations",
+    "source_documents": [
+      {
+        "title": "Bridging the implementation gap in global brain health: lessons from Canadian initiatives.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43217372/",
+        "type": "Journal Article, Review",
+        "method": "PubMed abstract via NCBI EFetch",
+        "retrieved_at": "2026-12-20T11:49:46+00:00",
+        "source_level": "Primary source excerpt",
+        "reason": ""
+      }
+    ],
+    "support_quotes": [
+      {
+        "section": "what_happened",
+        "quote": "We describe the CanDo Brain Health Implementation Initiative, a community-based, three-tier stepped-care framework.",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217372/"
+      }
+    ],
+    "analyst_exercise": {
+      "business_question": "What is the conversion rate of patients moving from Tier 1 (digital prompts) to Tier 3 (primary care referral)?",
+      "dataset_design": "A table containing Patient_ID, Tier_Level (1, 2, or 3), Date_Entered_Tier, Risk_Score, and Referral_Flag.",
+      "data_quality_check": "Verify that every patient record has a unique ID and that Tier_Level transitions follow a logical chronological sequence.",
+      "power_bi_deliverable": "A funnel chart showing the volume of patients at each tier and a line chart tracking the average risk score over time.",
+      "sql_practice": "SELECT Tier_Level, COUNT(Patient_ID) FROM BrainHealth_Initiative GROUP BY Tier_Level;"
+    },
+    "reading_tasks": [
+      "Open the primary source. Identify its authors or issuing organization, date and intended audience.",
+      "Find the baseline workflow and the actual intervention; do not assume either is described.",
+      "Separate measured outcomes from projected benefits, then identify possible confounders."
+    ],
+    "review_note": "Original-source text was retrieved and at least one exact evidence quotation was matched automatically. This does not guarantee the accuracy of all AI interpretations. Review the full source before citing.",
+    "ai_last_attempt_at": "2026-12-20T11:49:46+00:00",
+    "ai_last_attempt_provider": "gemini",
+    "ai_last_attempt_model": "gemini-3.1-flash-lite",
+    "ai_provider": "gemini"
+  },
+  {
     "id": "2681185211879c081ceb",
     "title": "Head-mounted virtual reality for hospitalised patient education: A scoping review.",
     "source_title": "Head-mounted virtual reality for hospitalised patient education: A scoping review.",

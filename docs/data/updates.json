@@ -1540,6 +1540,17 @@
     "summary": "Registered study (status: ACTIVE_NOT_RECRUITING). Registration is not proof of effectiveness."
   },
   {
+    "id": "bd85a3d3682907d1dbed",
+    "title": "Bridging the implementation gap in global brain health: lessons from Canadian initiatives.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217372/",
+    "source": "PubMed · Lancet Reg Health Am",
+    "source_type": "Research citation",
+    "published": "2026-12-09",
+    "category": "Research & evidence",
+    "region": "Global / unspecified",
+    "summary": "Indexed research citation. Verify study design, sample, results and limitations in the original publication."
+  },
+  {
     "id": "31cc83d71c89bab7bae6",
     "title": "eMOTE: a Smartphone Application for Binge Eating Based on DBT Skills",
     "url": "https://clinicaltrials.gov/study/NCT06683456",
@@ -1631,17 +1642,6 @@
     "id": "bbc025e0bae8ec36b56e",
     "title": "Exercise Snacks Compared With Conventional Exercise for Chronic Low Back Pain",
     "url": "https://clinicaltrials.gov/study/NCT07979608",
-    "source": "ClinicalTrials.gov",
-    "source_type": "Clinical trial registry",
-    "published": "2026-12-08",
-    "category": "Clinical trials",
-    "region": "Global / unspecified",
-    "summary": "Registered study (status: RECRUITING). Registration is not proof of effectiveness."
-  },
-  {
-    "id": "34991c97d0f903fb2656",
-    "title": "Implementation and Outcome Evaluation of Population Health Rural-Focused Care Model for Type 1 Diabetes",
-    "url": "https://clinicaltrials.gov/study/NCT07979803",
     "source": "ClinicalTrials.gov",
     "source_type": "Clinical trial registry",
     "published": "2026-12-08",
