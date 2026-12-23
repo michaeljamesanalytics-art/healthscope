@@ -1,11 +1,11 @@
 {
   "mode": "Automated source metadata",
-  "last_attempted_refresh": "2026-12-22T13:43:17+00:00",
-  "last_successful_refresh": "2026-12-22T13:43:17+00:00",
+  "last_attempted_refresh": "2026-12-23T13:23:19+00:00",
+  "last_successful_refresh": "2026-12-23T13:23:19+00:00",
   "sources": {
     "WHO": {
-      "status": "ok",
-      "count": 35
+      "status": "error",
+      "detail": "not well-formed (invalid token): line 3, column 347"
     },
     "PubMed": {
       "status": "ok",
